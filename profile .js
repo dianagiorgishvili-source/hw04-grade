@@ -1,0 +1,12 @@
+const firstName = "Diana";
+const city = "Gori";
+let age = 38;
+let sessionsDone = 1;
+const isStudent = true;
+sessionsDone = sessionsDone +1;
+console.log (`Hi, I am ${firstName} from ${city}.`);
+console.log (`I am ${age} years old and finished ${sessionsDone} sessions.`);
+console.log (`Student: ${isStudent}`);
+console.log(typeof firstName);
+console.log(typeof age);
+console.log(typeof isStudent);
